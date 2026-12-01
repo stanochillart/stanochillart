@@ -21,6 +21,14 @@ Prístroje pre telefón. Bez účtu. Bez hluku obchodu.
 
 ---
 
+## SmartCore
+
+Lokálne modely cez Android AICore. Ukážka toho, čo telefón zvládne, keď odpoveď ostane v kremíku. Android 17 a Gemini Nano 4. Dnes to má málokto. O rok, o dva to bude mať viac.
+
+- **[SmartCorePanels](https://stanochillart.github.io/SmartCorePanels/sk/)** · Motor je v skle. · [Stiahnuť](https://github.com/stanochillart/SmartCorePanels/releases/download/v1.0/SmartCorePanels-1.0.apk)
+
+---
+
 ## Hry
 
 Keď stôl stačil. Pár minút prec od dňa, bez toho aby si vstal.

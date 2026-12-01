@@ -25,6 +25,16 @@ Instruments for the phone. No account. No storefront noise.
 
 ---
 
+## SmartCore
+
+On-device models through Android AICore. A demonstration of what the phone can do when the answer stays in the silicon. Android 17 and Gemini Nano 4. Few devices have this today. In a year or two, more will.
+
+| App | | |
+|---|---|---|
+| **[SmartCorePanels](https://stanochillart.github.io/SmartCorePanels/)** | The engine is in the glass. | [Download](https://github.com/stanochillart/SmartCorePanels/releases/download/v1.0/SmartCorePanels-1.0.apk) |
+
+---
+
 ## Insert coin
 
 Arcade. A few minutes off the desk. A last pilot over the Moon. A miner who only wanted to get home and sleep. A walk through Ostrava, house by house.
