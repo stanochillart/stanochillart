@@ -10,7 +10,7 @@ I make Android apps mainly for myself. Clean. No ads. No tracking. Offline when 
 
 ## Core
 
-Instruments for the phone. No account. No storefront noise.
+Basic Android apps. I made the interface myself. The functions follow how I like to use a phone.
 
 | App | | |
 |---|---|---|

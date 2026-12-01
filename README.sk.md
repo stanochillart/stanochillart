@@ -8,7 +8,7 @@ Robím si Android aplikácie hlavne pre seba. Čisté. Bez reklám. Bez sledovan
 
 ## Core
 
-Prístroje pre telefón. Bez účtu. Bez hluku obchodu.
+Základné aplikácie pre Android. Rozhranie som si spravil sám. Funkcie podľa toho, ako chcem telefón používať.
 
 - **[CoreCamera](https://stanochillart.github.io/CoreCamera/sk/)** — Stlač spúšť. Počkaj. Fotografia sa vyvoláva. · [Stiahnuť](https://github.com/stanochillart/CoreCamera/releases/download/v1.6/CoreCamera-1.6.apk)
 - **[CorePlayer](https://stanochillart.github.io/CorePlayer/sk/)** — Tvoja hudba. Tvoje zariadenie. Žiadny cloud. · [Stiahnuť](https://github.com/stanochillart/CorePlayer/releases/download/v1.4/CorePlayer-1.4.apk)
