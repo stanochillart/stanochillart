@@ -47,4 +47,6 @@ Arcade. A few minutes off the desk. A last pilot over the Moon. A miner who only
 
 ---
 
+Problems: [Instagram @stanochillart](https://www.instagram.com/stanochillart/)
+
 [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

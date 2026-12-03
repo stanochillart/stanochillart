@@ -41,4 +41,6 @@ Posledný pilot nad Mesiacom. Havíř, ktorý chcel len prísť domov a spať. P
 
 ---
 
+Problémy: [Instagram @stanochillart](https://www.instagram.com/stanochillart/)
+
 [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
