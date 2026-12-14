@@ -32,6 +32,7 @@ On-device models through Android AICore. A demonstration of what the phone can d
 | App | | |
 |---|---|---|
 | **[SmartCorePanels](https://stanochillart.github.io/SmartCorePanels/)** | The engine is in the glass. | [Download](https://github.com/stanochillart/SmartCorePanels/releases/download/v1.0/SmartCorePanels-1.0.apk) |
+| **[Stopy v sade](https://stanochillart.github.io/Stopyvsade/)** | The orchard will not speak first. | [Download](https://github.com/stanochillart/Stopyvsade/releases/download/v1.0/Stopyvsade-1.0.apk) |
 
 ---
 
