@@ -14,7 +14,7 @@ Basic Android apps. I made the interface myself. The functions follow how I like
 
 | App | | |
 |---|---|---|
-| **[CoreCamera](https://stanochillart.github.io/CoreCamera/)** | Press the shutter. Wait. The photograph develops. | [Download](https://github.com/stanochillart/CoreCamera/releases/download/v1.6/CoreCamera-1.6.apk) |
+| **[CoreCamera](https://stanochillart.github.io/CoreCamera/)** | Press the shutter. Wait. The photograph develops. | [Download](https://github.com/stanochillart/CoreCamera/releases/download/v1.7/CoreCamera-1.7.apk) |
 | **[CorePlayer](https://stanochillart.github.io/CorePlayer/)** | Your music. Your device. No cloud. | [Download](https://github.com/stanochillart/CorePlayer/releases/download/v1.4/CorePlayer-1.4.apk) |
 | **[CoreRadio](https://stanochillart.github.io/CoreRadio/)** | Radio from the whole world. In your phone. | [Download](https://github.com/stanochillart/CoreRadio/releases/download/v1.2/CoreRadio-1.2.apk) |
 | **[CoreSystem](https://stanochillart.github.io/CoreSystem/)** | An onboard observatory for your Android. | [Download](https://github.com/stanochillart/CoreSystem/releases/download/v1.3.0/CoreSystem-1.3.0.apk) |
